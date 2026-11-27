@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/hero.svg" width="1200" alt="Rinat Madyarov — developer tooling for AI coding agents.">
+  <img src="./assets/bannerGithub.png" width="1200" alt="Rinat Madyarov — developer tooling for AI coding agents.">
 </p>
 
 ## What I do
